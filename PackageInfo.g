@@ -65,7 +65,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "leo.margolis@uam.es",
-    WWWHome       := "http://www.margollo.github.io",
+    WWWHome       := "https://margollo.github.io/",
     PostalAddress := Concatenation(
                "Departamento de Matematicas\n",
                "Universidad Autonoma de Madrid\n",
