@@ -24,16 +24,16 @@ The nilpotent table <M>T</M> for <M>A</M> (with respect to the basis <M>(b_1,
 <Mark><C>rnk</C></Mark>
 <Item>the rank <M>e</M> of <M>A</M> (i.e. the dimension of <M>A/A^2</M>).</Item>
 <Mark><C>wds</C></Mark>
-<Item>a list of length <M>d</M> with holes; if the <M>i</M>th entry is bounded, then 
+<Item>a list of length <M>d</M> with holes; if the <M>i</M>th entry is bound, then 
    it is of the form <M>[k,l]</M>. In this case, <M>w_i &gt; 1</M> and <M>b_i = b_k b_l</M> 
    and <M>w_k = 1</M> and <M>w_l = w_i-1</M> holds.</Item>
 <Mark><C>tab</C></Mark>
-<Item>a partial structure constants table for <M>A</M>; if <C>tab[i][j][k]</C> is bounded,
+<Item>a partial structure constants table for <M>A</M>; if <C>tab[i][j][k]</C> is bound,
    then it is <M>a_{i,j,k}</M>. Note that either a full vector <C>tab[i][j]</C> is
-   given or <C>tab[i][j]</C> is unbounded. The entry <C>tab[i][j][k]</C> is available
-   for <M>1 \leq i,j \leq e</M> and if <C>wds[i]</C> is unbounded.</Item>
+   given or <C>tab[i][j]</C> is unbound. The entry <C>tab[i][j][k]</C> is available
+   for <M>1 \leq i,j \leq e</M> and if <C>wds[i]</C> is unbound.</Item>
 <Mark><C>com</C></Mark>
-<Item>optional; if this is bounded, then it is a boolean. If this boolean
+<Item>optional; if this is bound, then it is a boolean. If this boolean
    is true, then the algebra is assumed to be commutative.</Item>
 </List>
 In a nilpotent table not all structure constants are readily available.
