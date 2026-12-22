@@ -61,7 +61,7 @@ isomorphism problem.
 <Heading>The Modular Isomorphism Problem (MIP)</Heading>
 The modular isomorphism problem asks whether an isomorphism of algebras <M>&PP;_p G \cong &PP;_p H</M> implies
 an isomorphism of groups <M>G \cong H</M> for two <M>p</M>-groups <M>G</M> and <M>H</M> and <M>&PP;_p</M> the field with <M>p</M>
-elements. This problem was open for a long time until first counterexamples
+elements. This problem was open for a long time until the first counterexamples
 for the prime <M>p=2</M> were found in <Cite Key="GLMdR22"/>. It remains open for odd
 primes and many other interesting classes of groups.
 <P/>

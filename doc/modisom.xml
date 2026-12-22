@@ -12,7 +12,7 @@ the other hand the canonical form of nilpotent algebras.
 <Section Label="Computing bins and checking bins">
 <Heading>Computing bins and checking bins</Heading>
 A set of groups which share all the group-theoretical invariants implemented
-in the package is called <E>bin</E>. To determine such bins the main function
+in the package is called a <E>bin</E>. To determine such bins the main function
 available is:
 <ManSection>
 <Func Name="BinsByGT" Arg="p, n, [L], [false]"/>
@@ -57,7 +57,7 @@ computes <C>BinsByGT(p, n, L, false)</C>.
 Moreover, all the three functions described before have variations
 where only those group-theoretical invariants are computed that 
 are known to be <M>&PP;</M>-invariants over any field <M>&PP;</M> of 
-characteristic <M>p</M>. The input and output of these functions is exactly 
+characteristic <M>p</M>. The input and output of these functions are exactly 
 as for the three previous functions.
 </Description>
 </ManSection>
@@ -126,7 +126,7 @@ the groups, for which the associated group algebras were determined to be non-is
 first non-isomorphic quotient); <C>time</C> contains the time used for the computation (in milliseconds).
 <P/>
 For big algebras all of these functions can use a lot of time and memory. To have a
-better idea on the progress of the calculations one should set <C>InfoModIsom</C> to 1.
+better idea of the progress of the calculations one should set <C>InfoModIsom</C> to 1.
 <P/>
 We first show how to study a fixed order:
 <Log><![CDATA[
@@ -537,13 +537,13 @@ Returns a list with one entry for each of the subgroups obtained with <C>Canonic
 <Func Name="IsCoveredByTheory" Arg="G"/>
 <Description>
 determines, whether <M>G</M> belongs to certain classes for which the Modular Isomorphism
-Problem has been solved positively. It does not check if a group contains a cyclic subgroup of index <M>p^2</M>, cf. <Cite Key="BK07"/>, as this takes some time, but this can be done by the function <C>HasCyclicSubgroupIOfIndexP2</C>. It does also not check if a group belongs to a certain family of 3-subgroups of maximal class (cf. <Cite Key="BK19"/> and <Cite Key="MS25SaoPaulo"/>) or certain 2-groups which are 2-generated and are dihedral modulo center <Cite Key="MS25Ibero"/>. What it does check is, if 
+Problem has been solved positively. It does not check if a group contains a cyclic subgroup of index <M>p^2</M>, cf. <Cite Key="BK07"/>, as this takes some time, but this can be done by the function <C>HasCyclicSubgroupIOfIndexP2</C>. It also does not check if a group belongs to a certain family of 3-subgroups of maximal class (cf. <Cite Key="BK19"/> and <Cite Key="MS25SaoPaulo"/>) or certain 2-groups which are 2-generated and are dihedral modulo center <Cite Key="MS25Ibero"/>. What it does check is, if 
 <M>G</M> is abelian <Cite Key="Des56"/>,
 <M>G</M> is a <M>2</M>-group of maximal class <Cite Key="Bag92"/>,
 <M>p</M> is odd, <M>|G| \leq p^{p+1}</M>, <M>G</M> has a maximal abelian subgroup and <M>G</M> is of maximal class <Cite Key="BC88"/>,
 <M>[G:Z(G)] = p^2</M> <Cite Key="Dre89"/>,
 <M>D_3(G) = 1 </M> <Cite Key="PS72"/> or <M> p </M> is odd and <M> D_4(G) = 1 </M> <Cite Key="Her07"/>,
-<M>\gamma_2(G)^p\gamma_3(G) = 1 </M> <Cite Key="San89"/> or the more generalisation which is Theorem B in <Cite Key="BGL24"/>,
+<M>\gamma_2(G)^p\gamma_3(G) = 1 </M> <Cite Key="San89"/> or the generalisation which is Theorem B in <Cite Key="BGL24"/>,
 <M>p</M> is odd and <M>[G:Z(G)]=p^3</M> <Cite Key="BGL24"/>,
 <M>G</M> has nilpotency class 2 and is 2-generated <Cite Key="BdR21"/>,
 <M>G</M> is elementary abelian-by-cyclic <Cite Key="Bag99"/>,
